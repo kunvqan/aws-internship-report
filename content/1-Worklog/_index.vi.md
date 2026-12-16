@@ -28,6 +28,6 @@ Nhật ký công việc ghi lại hành trình thực tập 12 tuần của mìn
 
 **Tuần 10:** [Hoàn thiện Proposal nhóm & Tham gia AWS re:Invent Watch and Build Party (Kiro / AI-DLC)](1.10-week10/)
 
-**Tuần 11:** [Triển khai Backend trên EC2 (`adspbooking-prod`) & Thực hiện Workshop nhóm](1.11-week11/)
+**Tuần 11:** [Triển khai Dự án (TV2 – Data & Analytics: Glue, Athena, 4 Lambda) & Workshop Phần 1](1.11-week11/)
 
-**Tuần 12:** [Triển khai `discuss-backend` với SSM, Đánh giá Well-Architected & Hoàn thiện Báo cáo](1.12-week12/)
+**Tuần 12:** [Kiểm thử Demo End-to-End, Đánh giá Well-Architected & Hoàn thiện Báo cáo](1.12-week12/)

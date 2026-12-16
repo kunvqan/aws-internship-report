@@ -28,6 +28,6 @@ This worklog chronicles my 12-week internship at **Amazon Web Services Viet Nam 
 
 **Week 10:** [Team Proposal Design & AWS re:Invent Watch and Build Party (Kiro / AI-DLC)](1.10-week10/)
 
-**Week 11:** [Production EC2 Deployment (`adspbooking-prod`) & Team Workshop Implementation](1.11-week11/)
+**Week 11:** [Capstone Project (TV2 – Data & Analytics: Glue, Athena, 4 Lambdas) & Workshop Part 1](1.11-week11/)
 
-**Week 12:** [SSM-Managed Backend (`discuss-backend`), Well-Architected Review & Final Report](1.12-week12/)
+**Week 12:** [End-to-End Demo Verification, Well-Architected Review & Final Internship Report](1.12-week12/)

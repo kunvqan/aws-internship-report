@@ -27,8 +27,7 @@ chapter: false
 
 &emsp; **Internship Duration:** From 01/10/2026 to 01/01/2027
 
-<!-- Add your photo to static/images/avatar.jpg and uncomment the line below -->
-<!-- ![Your profile picture](/images/avatar.jpg) -->
+![Your profile picture](/images/avatar.jpg)
 
 ### Report Content
 

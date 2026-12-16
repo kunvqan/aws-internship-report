@@ -1,6 +1,6 @@
 ---
 title: "Week 9 Worklog"
-date: 2024-01-01
+date: 2026-11-27
 weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
@@ -8,21 +8,20 @@ pre: " <b> 1.9. </b> "
 
 ### Week 9 Objectives:
 
-* Containerize web applications using Docker and store images in Amazon ECR.
-* Deploy and scale containerized workloads without managing servers using Amazon ECS on AWS Fargate.
-* Automate build and deployment workflows with AWS CodeBuild / CodePipeline and GitHub Actions.
+* Understand secure instance administration with AWS Systems Manager (SSM) Session Manager and observability with CloudWatch & AWS X-Ray.
+* Explore serverless analytics services (AWS Glue & Amazon Athena) and complete Team Blog 3.
 
 ### Tasks to be carried out this week:
+
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 1 | - Learn Docker fundamentals (Dockerfile, Images, Containers, Multi-stage builds) <br> - **Practice:** Containerize a sample web app and test it locally | 11/23/2026 | 11/23/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 2 | - Learn Amazon ECR (Elastic Container Registry) <br> - **Practice:** Create an ECR repository, authenticate via AWS CLI, and push Docker image | 11/24/2026 | 11/24/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Learn Amazon ECS (Clusters, Task Definitions, Services) & AWS Fargate <br> - **Practice:** Deploy the containerized app on ECS Fargate behind an ALB | 11/25/2026 | 11/25/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Learn CI/CD concepts with AWS CodeBuild, CodeDeploy, and CodePipeline <br> - **Practice:** Set up an automated build pipeline from GitHub to ECR/ECS | 11/26/2026 | 11/26/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Learn GitHub Actions for static sites & container deployments <br> - Overview of Amazon EKS (Kubernetes on AWS) | 11/27/2026 | 11/27/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | - Study **AWS Systems Manager (SSM)** architecture: SSM Agent, Fleet Manager, Session Manager, and Parameter Store | 11/23/2026 | 11/23/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Study **Amazon CloudWatch** (Metrics, Logs, Alarms), **AWS X-Ray** (`Default` tracing group), and **Amazon EventBridge** (`default` event bus) | 11/24/2026 | 11/24/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - **Practice:** Explore **AWS Glue** (Data Catalog / ETL Crawlers) and **Amazon Athena** (`primary` workgroup) to understand serverless data querying on S3 | 11/25/2026 | 11/25/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Co-author and polish **Team Blog 3** (*AWS Serverless Architecture: Building a Web Application with AWS Lambda, API Gateway, and DynamoDB*) | 11/26/2026 | 11/26/2026 | [Blog 3](../../3-blogsposted/3.3-blog3/) |
+| 5 | - Publish Team Blog 3 on AWS Study Group and review container fundamentals (Docker, ECR, ECS Fargate) | 11/27/2026 | 11/27/2026 | [Blog 3](../../3-blogsposted/3.3-blog3/) |
 
 ### Week 9 Achievements:
 
-* Built optimized Docker images and pushed them to Amazon ECR.
-* Deployed a containerized application on Amazon ECS Fargate with zero EC2 server management.
-* Automated build-test-deploy workflows using CI/CD pipelines.
+* Learned how AWS Systems Manager eliminates the need for open SSH ports and bastion hosts when administering EC2 servers.
+* Explored serverless analytics with AWS Glue and Athena (aligning with our team's IoT Weather Platform data-lake proposal) and completed all 3 team technical blogs.

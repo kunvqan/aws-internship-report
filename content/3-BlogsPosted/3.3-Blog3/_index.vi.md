@@ -8,7 +8,7 @@ pre: " <b> 3.3. </b> "
 
 # AWS SERVERLESS ARCHITECTURE: XÂY DỰNG HỆ THỐNG WEB KHÔNG CẦN QUẢN LÝ SERVER VỚI AWS LAMBDA VÀ API GATEWAY
 
-> **Bài viết gốc:** [AWS Study Group – Facebook](https://www.facebook.com/groups/awsstudygroupfcj/posts/YOUR_POST_ID/)
+> **Bài viết gốc:** [AWS Study Group – Facebook](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2370336720397953/)
 
 ### Giới thiệu
 

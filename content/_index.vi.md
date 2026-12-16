@@ -25,8 +25,7 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ ngày 01/10/2026 đến ngày 01/01/2027
 
-<!-- Thêm ảnh đại diện vào static/images/avatar.jpg rồi bỏ comment dòng dưới -->
-<!-- ![Ảnh đại diện của bạn](/images/avatar.jpg) -->
+![Ảnh đại diện của bạn](/images/avatar.jpg)
 
 
 

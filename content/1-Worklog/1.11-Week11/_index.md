@@ -1,6 +1,6 @@
 ---
 title: "Week 11 Worklog"
-date: 2024-01-01
+date: 2026-12-11
 weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
@@ -8,21 +8,22 @@ pre: " <b> 1.11. </b> "
 
 ### Week 11 Objectives:
 
-* Finalize the system architecture diagram, cost estimation, and security design in the Proposal.
-* Provision AWS infrastructure and deploy the end-to-end Workshop application.
-* Conduct functional, performance, and failure-handling tests.
+* Deploy and operate a real production web application server on Amazon EC2 in `ap-southeast-1` with a static Elastic IP and scoped Security Group rules.
+* Execute and document our team's hands-on AWS Workshop (*Secure Hybrid Access to S3 using VPC Endpoints*).
 
 ### Tasks to be carried out this week:
+
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 1 | - Finalize Proposal architecture diagram & AWS Pricing Calculator estimate <br> - Set up dedicated IAM roles, VPC/subnets, and storage resources for the project | 12/07/2026 | 12/07/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 2 | - Implement backend services (Lambda / ECS / Database) and API integrations <br> - Configure environment variables and secrets securely | 12/08/2026 | 12/08/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 3 | - Deploy frontend / client interface and connect to backend endpoints <br> - Set up CloudWatch logging and monitoring for the project | 12/09/2026 | 12/09/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 4 | - Run end-to-end integration tests and fix bugs <br> - Capture screenshots and architecture diagrams for Workshop documentation | 12/10/2026 | 12/10/2026 | <https://cloudjourney.awsfcaj.com/> |
-| 5 | - Write step-by-step Workshop guide (Prerequisites, Setup, Testing, Clean up) <br> - Review project progress with mentors | 12/11/2026 | 12/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 1 | - **Practice:** Launch production EC2 instance **`adspbooking-prod`** (`t3.small`, `ap-southeast-1a`, key pair `adspbooking`) and allocate/associate a dedicated **Elastic IP** | 12/07/2026 | 12/07/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 2 | - Configure Security Group (`launch-wizard-1`), deploy backend runtime, and verify stable external access & service uptime | 12/08/2026 | 12/08/2026 |  |
+| 3 | - Collaborate with teammates on the **Team Workshop**: set up VPC Cloud & VPC On-Premise topology and test **S3 Gateway VPC Endpoint** | 12/09/2026 | 12/09/2026 | [Workshop](../../5-workshop/) |
+| 4 | - Continue **Team Workshop**: configure **S3 Interface VPC Endpoint**, Route 53 Private DNS resolution, and verify **VPC Endpoint Policies** | 12/10/2026 | 12/10/2026 | [Workshop](../../5-workshop/) |
+| 5 | - Complete Workshop cleanup verification and organize bilingual Markdown documentation + step-by-step screenshots | 12/11/2026 | 12/11/2026 | [Workshop](../../5-workshop/) |
 
 ### Week 11 Achievements:
 
-* Completed end-to-end deployment of the internship project on AWS.
-* Verified system functionality, security boundaries, and CloudWatch monitoring.
-* Documented reproducible step-by-step instructions and clean-up steps for the Workshop.
+* Successfully deployed and stabilized `adspbooking-prod` (`t3.small` with Elastic IP) in `ap-southeast-1` for real application traffic.
+* Completed and documented the team's hybrid networking Workshop covering Gateway Endpoints, Interface Endpoints, DNS simulation, and S3 Endpoint Policies.
+
+![Running EC2 Instances (adspbooking-prod & discuss-backend) in ap-southeast-1](/images/aws-evidence/ec2-instances-sg.png)

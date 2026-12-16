@@ -6,28 +6,28 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-This worklog documents my 12-week internship journey at **First Cloud AI Journey (FCAJ)** from **10/01/2026 to 12/20/2026** (working Monday to Friday). Each week combines foundational AWS theory, hands-on labs from [AWS Cloud Journey](https://cloudjourney.awsfcaj.com/), and practical project implementation.
+This worklog chronicles my 12-week internship at **Amazon Web Services Viet Nam (First Cloud AI Journey – FCAJ)** from **10/01/2026 to 12/18/2026** (Monday to Friday). Each week pairs AWS core concepts with hands-on labs on my AWS account (`ap-southeast-1` and `us-east-1`), technical blog writing, community events, and real-world backend deployments.
 
-**Week 1:** [Getting familiar with FCAJ, AWS Cloud overview, and setting up AWS Free Tier account](1.1-week1/)
+**Week 1:** [FCAJ Onboarding, AWS Account Security (MFA) & Billing/Budgets Setup](1.1-week1/)
 
-**Week 2:** [AWS Networking fundamentals with VPC, Subnets, Routing, and Security](1.2-week2/)
+**Week 2:** [Multi-AZ VPC Networking, Subnets, Route Tables & Security Groups (`us-east-1`)](1.2-week2/)
 
-**Week 3:** [Compute with Amazon EC2, EBS, Elastic Load Balancing, and Auto Scaling](1.3-week3/)
+**Week 3:** [Amazon EC2 Compute (Linux/Windows), IAM Instance Profiles & AMI/EBS Snapshots](1.3-week3/)
 
-**Week 4:** [Storage & Content Delivery with Amazon S3, EFS, and CloudFront](1.4-week4/)
+**Week 4:** [Amazon S3 Cross-Region Replication (CRR), Storage Lens & CloudFront OAC](1.4-week4/)
 
-**Week 5:** [Identity, Access Management & Cloud Security (IAM, KMS, WAF, CloudTrail)](1.5-week5/)
+**Week 5:** [AWS IAM Roles, Customer-Managed Policies, KMS & Secrets Manager](1.5-week5/)
 
-**Week 6:** [Managed Databases on AWS (RDS, Aurora, DynamoDB, ElastiCache)](1.6-week6/)
+**Week 6:** [Managed Databases: Amazon Lightsail MySQL & Aurora PostgreSQL Serverless v2](1.6-week6/)
 
-**Week 7:** [Monitoring, Logging & Infrastructure as Code (CloudWatch, EventBridge, CloudFormation)](1.7-week7/)
+**Week 7:** [Amazon Lightsail Web Hosting (`Workshop-WordPress`), Resource Explorer & Cost Tracking](1.7-week7/)
 
-**Week 8:** [Serverless Architecture & Application Integration (Lambda, API Gateway, SQS, SNS)](1.8-week8/)
+**Week 8:** [Serverless & Messaging (AWS Lambda Function URLs, SNS, SQS) & Team Blogs](1.8-week8/)
 
-**Week 9:** [Containers & CI/CD Pipelines (Docker, ECR, ECS Fargate, CodePipeline)](1.9-week9/)
+**Week 9:** [AWS Systems Manager (SSM), Observability & Data Services (Glue, Athena)](1.9-week9/)
 
-**Week 10:** [Generative AI & Machine Learning Services on AWS (Bedrock, SageMaker, AI Services)](1.10-week10/)
+**Week 10:** [Team Proposal Design & AWS re:Invent Watch and Build Party (Kiro / AI-DLC)](1.10-week10/)
 
-**Week 11:** [Capstone Project & Workshop Implementation](1.11-week11/)
+**Week 11:** [Production EC2 Deployment (`adspbooking-prod`) & Team Workshop Implementation](1.11-week11/)
 
-**Week 12:** [Well-Architected Review, Report Completion & Online Submission](1.12-week12/)
+**Week 12:** [SSM-Managed Backend (`discuss-backend`), Well-Architected Review & Final Report](1.12-week12/)

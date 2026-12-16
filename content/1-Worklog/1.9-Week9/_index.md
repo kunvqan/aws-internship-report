@@ -24,4 +24,4 @@ pre: " <b> 1.9. </b> "
 ### Week 9 Achievements:
 
 * Learned how AWS Systems Manager eliminates the need for open SSH ports and bastion hosts when administering EC2 servers.
-* Explored serverless analytics with AWS Glue and Athena (aligning with our team's IoT Weather Platform data-lake proposal) and completed all 3 team technical blogs.
+* Explored serverless analytics with AWS Glue and Athena (laying the foundation for our team's *S3 Data Lifecycle Advisor* analytics pipeline) and completed all 3 team technical blogs.

@@ -24,4 +24,4 @@ pre: " <b> 1.9. </b> "
 ### Kết quả đạt được tuần 9:
 
 * Nắm rõ cách dùng AWS Systems Manager để quản trị EC2 an toàn không cần mở cổng SSH hay dựng bastion host.
-* Hiểu quy trình xử lý dữ liệu bằng AWS Glue và Athena (áp dụng cho kiến trúc data lake trong Proposal của nhóm) và hoàn thành trọn bộ 3 bài blog nhóm.
+* Hiểu quy trình xử lý dữ liệu bằng AWS Glue và Athena (tạo nền tảng cho luồng phân tích trong dự án *S3 Data Lifecycle Advisor* của nhóm) và hoàn thành trọn bộ 3 bài blog nhóm.

@@ -59,5 +59,4 @@ pre: " <b> 4.1. </b> "
 
 #### Event Photos
 
-<!-- Add your check-in photo to static/images/4-EventParticipated/event1-checkin.jpg and uncomment below -->
-<!-- ![Check-in at AWS re:Invent Watch and Build Party](/images/4-EventParticipated/event1-checkin.jpg) -->
+![Check-in at AWS re:Invent Watch and Build Party](/images/4-EventParticipated/event1-checkin.png)

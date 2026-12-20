@@ -59,5 +59,4 @@ pre: " <b> 4.1. </b> "
 
 #### Hình ảnh sự kiện
 
-<!-- Thêm ảnh check-in của bạn vào static/images/4-EventParticipated/event1-checkin.jpg rồi bỏ comment dòng dưới -->
-<!-- ![Ảnh check-in sự kiện AWS re:Invent Watch and Build Party](/images/4-EventParticipated/event1-checkin.jpg) -->
+![Ảnh check-in sự kiện AWS re:Invent Watch and Build Party](/images/4-EventParticipated/event1-checkin.png)

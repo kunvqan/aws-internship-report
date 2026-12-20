@@ -11,7 +11,6 @@ pre: " <b> 4.2. </b> "
 ### 1. General Information
 
 * **Event Name:** The Software Factory: What It Means for the Next Generation
-* **Event Page:** <https://luma.com/vprex4yt>
 * **Format:** Offline (in-person technical talk series & industry discussion)
 * **Date & Time:** 09:00 – 12:00, Saturday, December 19, 2026
 * **Location:** Bitexco Financial Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City, Vietnam

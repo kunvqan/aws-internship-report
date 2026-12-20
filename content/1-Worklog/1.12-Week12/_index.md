@@ -18,8 +18,8 @@ pre: " <b> 1.12. </b> "
 | 1 | - Integrate TV2 Analytics outputs with the Rule Engine (`normalize_evidence`, `evaluate_rules`), Amazon Bedrock Advisor, Step Functions, and SNS notifications; verify automated Aurora snapshot & AWS Budgets status | 12/14/2026 | 12/14/2026 | [Demo Evidence](../../5-workshop/5.7-demo-evidence/) |
 | 2 | - Review AWS Well-Architected Framework 6 Pillars (Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, Sustainability) against our project and lab architectures | 12/15/2026 | 12/15/2026 | <https://aws.amazon.com/architecture/well-architected/> |
 | 3 | - Verify all **6 end-to-end demo scenarios** (`RECOMMEND`, `REJECT`, `ESCALATE`, `TRANSITION_CONFLICT`, `STALE`, and production safety), review CloudWatch Dashboard metrics, and validate `scripts/cleanup.py` dry-run | 12/16/2026 | 12/16/2026 | [Workshop Clean-up](../../5-workshop/5.9-cleanup/) |
-| 4 | - Compile all 7 report sections (Worklog, Proposal, Blogs, Event Summary, Workshop, Self-Assessment, Feedback) in English & Vietnamese using Hugo (`hugo-theme-learn`) | 12/17/2026 | 12/17/2026 |  |
-| 5 | - Configure GitHub Actions CI/CD workflow (`.github/workflows/hugo.yml`), deploy the site to GitHub Pages, verify all links & screenshots, and submit the final internship report | 12/18/2026 | 12/18/2026 |  |
+| 4 | - Compile all 7 report sections (Worklog, Proposal, Blogs, Event Summary, Workshop, Self-Assessment, Feedback) in English & Vietnamese using Hugo (`hugo-theme-learn`) | 12/17/2026 | 12/17/2026 | <https://gohugo.io/documentation/> |
+| 5 | - Configure GitHub Actions CI/CD workflow (`.github/workflows/hugo.yml`), deploy the site to GitHub Pages, verify all links & screenshots, and submit the final internship report <br> - **Event:** Attend *The Software Factory: What It Means for the Next Generation* at Bitexco Financial Tower (12/19/2026) | 12/18/2026 | 12/19/2026 | [Event 2](../../4-eventparticipated/4.2-event2/) |
 
 ### Week 12 Achievements:
 

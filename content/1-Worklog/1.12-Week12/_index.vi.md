@@ -18,8 +18,8 @@ pre: " <b> 1.12. </b> "
 | 1 | - Tích hợp đầu ra tầng Analytics (TV2) với Rule Engine (`normalize_evidence`, `evaluate_rules`), Amazon Bedrock Advisor, Step Functions và SNS; kiểm tra bản sao lưu Aurora tự động & trạng thái AWS Budgets | 14/12/2026 | 14/12/2026 | [Demo Evidence](../../5-workshop/5.7-demo-evidence/) |
 | 2 | - Đối chiếu các kiến trúc lab và dự án với 6 trụ cột của AWS Well-Architected Framework (Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, Sustainability) | 15/12/2026 | 15/12/2026 | <https://aws.amazon.com/architecture/well-architected/> |
 | 3 | - Kiểm chứng đầy đủ **6 kịch bản demo end-to-end** (`RECOMMEND`, `REJECT`, `ESCALATE`, `TRANSITION_CONFLICT`, `STALE` và an toàn production), xem CloudWatch Dashboard và kiểm tra `scripts/cleanup.py` | 16/12/2026 | 16/12/2026 | [Dọn dẹp tài nguyên](../../5-workshop/5.9-cleanup/) |
-| 4 | - Tổng hợp trọn bộ 7 mục báo cáo (Worklog, Proposal, Blogs, Sự kiện, Workshop, Tự đánh giá, Đóng góp ý kiến) song ngữ Anh – Việt trên nền tảng Hugo (`hugo-theme-learn`) | 17/12/2026 | 17/12/2026 |  |
-| 5 | - Thiết lập CI/CD bằng GitHub Actions (`.github/workflows/hugo.yml`), deploy báo cáo lên GitHub Pages, kiểm tra toàn bộ liên kết/hình ảnh và nộp báo cáo cuối kỳ | 18/12/2026 | 18/12/2026 |  |
+| 4 | - Tổng hợp trọn bộ 7 mục báo cáo (Worklog, Proposal, Blogs, Sự kiện, Workshop, Tự đánh giá, Đóng góp ý kiến) song ngữ Anh – Việt trên nền tảng Hugo (`hugo-theme-learn`) | 17/12/2026 | 17/12/2026 | <https://gohugo.io/documentation/> |
+| 5 | - Thiết lập CI/CD bằng GitHub Actions (`.github/workflows/hugo.yml`), deploy báo cáo lên GitHub Pages, kiểm tra toàn bộ liên kết/hình ảnh và nộp báo cáo cuối kỳ <br> - **Sự kiện:** Tham dự *The Software Factory: What It Means for the Next Generation* tại Bitexco Financial Tower (19/12/2026) | 18/12/2026 | 19/12/2026 | [Event 2](../../4-eventparticipated/4.2-event2/) |
 
 ### Kết quả đạt được tuần 12:
 

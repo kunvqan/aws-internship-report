@@ -6,6 +6,16 @@ chapter: false
 pre: " <b> 5.7. </b> "
 ---
 
+#### Video Demo
+
+Xem video demo đầy đủ quá trình vận hành **S3 Data Lifecycle Advisor with Amazon Bedrock** trên AWS:
+
+- **Link YouTube Demo:** <https://www.youtube.com/watch?v=9Z3VbvDi7l0>
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 1rem 0;">
+  <iframe src="https://www.youtube.com/embed/9Z3VbvDi7l0" title="S3 Data Lifecycle Advisor with Amazon Bedrock - Demo" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allowfullscreen></iframe>
+</div>
+
 #### Chạy cả sáu kịch bản
 
 ```powershell
